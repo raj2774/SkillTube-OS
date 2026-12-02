@@ -1,0 +1,47 @@
+[
+  {
+    "id": "example001",
+    "title": "Example video: a simple morning routine that outperformed the channel",
+    "channel": "Example Channel",
+    "handle": "@example",
+    "subs": 10000,
+    "views": 250000,
+    "median": 8000,
+    "outlier": 31.3,
+    "date": "2026-01-15",
+    "category": "Example",
+    "format": "Talking head",
+    "flag": "",
+    "thumb": ""
+  },
+  {
+    "id": "example002",
+    "title": "Example video: three mistakes in a first product launch",
+    "channel": "Sample Studio",
+    "handle": "@sample",
+    "subs": 4200,
+    "views": 64000,
+    "median": 3000,
+    "outlier": 21.3,
+    "date": "2026-02-02",
+    "category": "Example",
+    "format": "List",
+    "flag": "",
+    "thumb": ""
+  },
+  {
+    "id": "example003",
+    "title": "Example short: one sentence that stopped the scroll",
+    "channel": "Example Channel",
+    "handle": "@example",
+    "subs": 10000,
+    "views": 180000,
+    "median": 12000,
+    "outlier": 15,
+    "date": "2026-03-01",
+    "category": "Example",
+    "format": "Short",
+    "flag": "Short",
+    "thumb": ""
+  }
+]

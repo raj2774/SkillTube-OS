@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T13:53:38+00:00",
+  "title": "Design System: YouTube OS",
+  "extensions": {
+    "colorMeta": {
+      "on-air-red": {
+        "role": "primary",
+        "displayName": "On-Air Red",
+        "canonical": "#e5002b",
+        "tonalRamp": [
+          "#260000",
+          "#520002",
+          "#8a0002",
+          "#bc001a",
+          "#ec2537",
+          "#ff6765",
+          "#ffa9a2",
+          "#ffe1dd"
+        ]
+      },
+      "on-air-red-hover": {
+        "role": "primary",
+        "displayName": "On-Air Red, Pressed",
+        "canonical": "#c70025",
+        "tonalRamp": [
+          "#240000",
+          "#530001",
+          "#870009",
+          "#b9001f",
+          "#dd4447",
+          "#f97873",
+          "#ffaba4",
+          "#ffe3df"
+        ]
+      },
+      "on-air-red-bright": {
+        "role": "primary",
+        "displayName": "On-Air Red, Lifted",
+        "canonical": "#ff3b52",
+        "tonalRamp": [
+          "#240000",
+          "#520007",
+          "#840017",
+          "#b50e2e",
+          "#e82f47",
+          "#ff6870",
+          "#ffacaa",
+          "#ffe2e0"
+        ]
+      },
+      "on-air-red-soft": {
+        "role": "primary",
+        "displayName": "On-Air Red, Wash",
+        "canonical": "#fdebee",
+        "tonalRamp": [
+          "#0f0a0b",
+          "#2a2324",
+          "#483f41",
+          "#695e60",
+          "#8b7f81",
+          "#afa1a3",
+          "#d4c4c7",
+          "#fbe9ec"
+        ]
+      },
+      "on-air-red-line": {
+        "role": "primary",
+        "displayName": "Red Hairline",
+        "canonical": "#f08d9c",
+        "tonalRamp": [
+          "#1d0006",
+          "#40131d",
+          "#662d37",
+          "#8e4954",
+          "#b86673",
+          "#e48593",
+          "#ffaab8",
+          "#ffe1e6"
+        ]
+      },
+      "on-air-red-night-soft": {
+        "role": "primary",
+        "displayName": "On-Air Red, Night Wash",
+        "canonical": "#3b171c",
+        "tonalRamp": [
+          "#1c0205",
+          "#3c181d",
+          "#5a363a",
+          "#79575a",
+          "#99797b",
+          "#b99d9f",
+          "#dbc2c4",
+          "#fde9ea"
+        ]
+      },
+      "link-blue": {
+        "role": "secondary",
+        "displayName": "Ink Blue",
+        "canonical": "#1e59cd",
+        "tonalRamp": [
+          "#000136",
+          "#001b63",
+          "#083895",
+          "#1d57ca",
+          "#497ee3",
+          "#75a4fa",
+          "#a7caff",
+          "#deefff"
+        ]
+      },
+      "link-blue-night": {
+        "role": "secondary",
+        "displayName": "Ink Blue, Night",
+        "canonical": "#81aaf7",
+        "tonalRamp": [
+          "#010923",
+          "#112347",
+          "#29416e",
+          "#436097",
+          "#5f81c2",
+          "#7ca4f0",
+          "#a6caff",
+          "#deefff"
+        ]
+      },
+      "stage-outline": {
+        "role": "tertiary",
+        "displayName": "Outline Violet",
+        "canonical": "#8e71d6",
+        "tonalRamp": [
+          "#0f0127",
+          "#2a174d",
+          "#473276",
+          "#684fa2",
+          "#8a6dd0",
+          "#ab93f0",
+          "#cebaff",
+          "#f0e9ff"
+        ]
+      },
+      "stage-script": {
+        "role": "tertiary",
+        "displayName": "Script Blue",
+        "canonical": "#4087de",
+        "tonalRamp": [
+          "#00082a",
+          "#002351",
+          "#0e417c",
+          "#2561a9",
+          "#3d83d8",
+          "#68a7f7",
+          "#9bcdff",
+          "#d8f1ff"
+        ]
+      },
+      "stage-filming": {
+        "role": "tertiary",
+        "displayName": "Filming Amber",
+        "canonical": "#c9690c",
+        "tonalRamp": [
+          "#200000",
+          "#451200",
+          "#6d2c00",
+          "#974800",
+          "#c46507",
+          "#e58c4b",
+          "#ffb57e",
+          "#ffe3c1"
+        ]
+      },
+      "stage-editing": {
+        "role": "tertiary",
+        "displayName": "Editing Rose",
+        "canonical": "#c95a8b",
+        "tonalRamp": [
+          "#20000d",
+          "#450928",
+          "#6d2245",
+          "#973c65",
+          "#c45787",
+          "#e67faa",
+          "#ffa9cd",
+          "#ffddf1"
+        ]
+      },
+      "stage-packaging": {
+        "role": "tertiary",
+        "displayName": "Packaging Cyan",
+        "canonical": "#009bbe",
+        "tonalRamp": [
+          "#000f1b",
+          "#002c3e",
+          "#004b62",
+          "#006d89",
+          "#0091b2",
+          "#48b4d5",
+          "#80d7f5",
+          "#b2fcff"
+        ]
+      },
+      "stage-scheduled": {
+        "role": "tertiary",
+        "displayName": "Scheduled Teal",
+        "canonical": "#00a286",
+        "tonalRamp": [
+          "#00110a",
+          "#003023",
+          "#00513f",
+          "#00745d",
+          "#00997e",
+          "#4bbba0",
+          "#82dec5",
+          "#b4ffeb"
+        ]
+      },
+      "stage-published": {
+        "role": "tertiary",
+        "displayName": "Published Green",
+        "canonical": "#369e4e",
+        "tonalRamp": [
+          "#001200",
+          "#003004",
+          "#00511a",
+          "#197432",
+          "#339a4b",
+          "#64bc73",
+          "#93de9e",
+          "#c2ffc9"
+        ]
+      },
+      "state-error": {
+        "role": "tertiary",
+        "displayName": "Error Red",
+        "canonical": "#c22826",
+        "tonalRamp": [
+          "#240000",
+          "#530000",
+          "#810008",
+          "#b11f1f",
+          "#d64e45",
+          "#f37d72",
+          "#ffaa9f",
+          "#ffe3dd"
+        ]
+      },
+      "state-warning": {
+        "role": "tertiary",
+        "displayName": "Warning Amber",
+        "canonical": "#a0600b",
+        "tonalRamp": [
+          "#1c0300",
+          "#3e1a00",
+          "#643500",
+          "#8c5100",
+          "#b07331",
+          "#cf9963",
+          "#eebf93",
+          "#ffe7c3"
+        ]
+      },
+      "state-success": {
+        "role": "tertiary",
+        "displayName": "Success Green",
+        "canonical": "#257c3a",
+        "tonalRamp": [
+          "#001200",
+          "#003007",
+          "#05501d",
+          "#1f7434",
+          "#4d9559",
+          "#7ab682",
+          "#a7d8ad",
+          "#d5fad8"
+        ]
+      },
+      "n0": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n1": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "#f5f6f8",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n2": {
+        "role": "neutral",
+        "displayName": "Light Rule",
+        "canonical": "#ebecef",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n3": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#dee0e3",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n4": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "#caccd0",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n5": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#9da0a5",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n6": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#6a6d73",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n7": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4b4f54",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n8": {
+        "role": "neutral",
+        "displayName": "Raised Ink",
+        "canonical": "#313439",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n9": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#1f2226",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      },
+      "n10": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#12151a",
+        "tonalRamp": [
+          "#12151a",
+          "#1f2226",
+          "#313439",
+          "#4b4f54",
+          "#6a6d73",
+          "#caccd0",
+          "#ebecef",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The Today greeting."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles and the sign-in title."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Section heads such as Up next."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Idea and video card titles."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Rank and slot figures, board counts."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Interface text."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "Status lines and scripts."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Slot notes, rail group names, board column names."
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu",
+        "value": "0 12px 32px rgba(18, 21, 26, .14), 0 2px 6px rgba(18, 21, 26, .06)",
+        "purpose": "Menus, search results and popovers."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 64px rgba(18, 21, 26, .22), 0 4px 12px rgba(18, 21, 26, .08)",
+        "purpose": "Dialogs and the mobile drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "The one ease-out curve for every state change."
+      },
+      {
+        "name": "d1",
+        "value": "150ms",
+        "purpose": "Hover, press and colour changes."
+      },
+      {
+        "name": "d2",
+        "value": "200ms",
+        "purpose": "Drawer and panel moves."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "760px"
+      },
+      {
+        "name": "chat-single",
+        "value": "900px"
+      },
+      {
+        "name": "rail-icons",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Create Button",
+      "kind": "button",
+      "refersTo": "button-create",
+      "description": "The one primary action per screen, top right: on-air red with white text.",
+      "html": "<button class=\"ds-create\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Create</span></button>",
+      "css": ".ds-create { font-family: var(--f, 'Archivo', system-ui, sans-serif); height: 36px; padding: 0 14px 0 10px; border: 0; border-radius: 8px; background: var(--pick, #e5002b); color: var(--on-pick, #fff); display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; cursor: pointer; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-create:hover { background: var(--pick-hover, #c70025); } .ds-create:focus-visible { outline: 2px solid var(--link, #1e59cd); outline-offset: 2px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink button for the main action inside a page or card.",
+      "html": "<button class=\"ds-btn-primary\">Add to board</button>",
+      "css": ".ds-btn-primary { font-family: var(--f, 'Archivo', system-ui, sans-serif); height: 36px; padding: 0 14px; border: 1px solid var(--primary-bg, #12151a); border-radius: 8px; background: var(--primary-bg, #12151a); color: var(--primary-fg, #fff); font-weight: 600; font-size: 14px; cursor: pointer; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-btn-primary:hover { background: var(--primary-hover, #313439); border-color: var(--primary-hover, #313439); } .ds-btn-primary:focus-visible { outline: 2px solid var(--link, #1e59cd); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper button with a hairline outline for secondary actions.",
+      "html": "<button class=\"ds-btn\">Save</button>",
+      "css": ".ds-btn { font-family: var(--f, 'Archivo', system-ui, sans-serif); height: 36px; padding: 0 14px; border: 1px solid var(--btn-line, #caccd0); border-radius: 8px; background: var(--btn, #fff); color: var(--text, #12151a); font-weight: 600; font-size: 14px; cursor: pointer; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-btn:hover { background: var(--btn-hover, #f5f6f8); } .ds-btn:focus-visible { outline: 2px solid var(--link, #1e59cd); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Filter and context chips; pressed chips turn ink.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Channel DNA</button><button class=\"ds-chip\" aria-pressed=\"false\">A video</button></div>",
+      "css": ".ds-chips { display: flex; gap: 6px; } .ds-chip { font-family: var(--f, 'Archivo', system-ui, sans-serif); height: 32px; padding: 0 12px; border: 1px solid transparent; border-radius: 8px; background: var(--chip, #ebecef); color: var(--text, #12151a); font-weight: 500; font-size: 13px; cursor: pointer; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-chip:hover { background: var(--chip-hover, #dee0e3); } .ds-chip[aria-pressed='true'] { background: var(--primary-bg, #12151a); color: var(--primary-fg, #fff); font-weight: 600; } .ds-chip:focus-visible { outline: 2px solid var(--link, #1e59cd); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Hairline field with an ink-blue focus ring.",
+      "html": "<label class=\"ds-field\"><span>Email</span><input class=\"ds-in\" type=\"email\" placeholder=\"you@example.com\"></label>",
+      "css": ".ds-field { font-family: var(--f, 'Archivo', system-ui, sans-serif); display: grid; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted, #6a6d73); } .ds-in { font: inherit; font-size: 14px; font-weight: 400; color: var(--text, #12151a); min-height: 40px; padding: 8px 12px; border: 1px solid var(--border-strong, #caccd0); border-radius: 8px; background: var(--input, #fff); outline: none; transition: border-color 150ms cubic-bezier(.2, .8, .2, 1), box-shadow 150ms cubic-bezier(.2, .8, .2, 1); } .ds-in:focus { border-color: var(--link, #1e59cd); box-shadow: 0 0 0 1px var(--link, #1e59cd); }"
+    },
+    {
+      "name": "Rail Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Ink rail; the current page is a solid red row with white text and count.",
+      "html": "<nav class=\"ds-rail\"><a class=\"ds-item\" aria-current=\"page\" href=\"#\">Today</a><a class=\"ds-item\" href=\"#\">Ideas<span>5</span></a><a class=\"ds-item\" href=\"#\">Content<span>8</span></a></nav>",
+      "css": ".ds-rail { font-family: var(--f, 'Archivo', system-ui, sans-serif); width: 248px; padding: 8px 12px; background: var(--rail, #12151a); display: grid; gap: 2px; border-radius: 12px; } .ds-item { display: flex; align-items: center; height: 36px; padding: 0 10px; border-radius: 8px; color: var(--rail-text, #caccd0); font-size: 14px; font-weight: 500; text-decoration: none; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1), color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-item span { margin-left: auto; font-size: 12px; font-variant-numeric: tabular-nums; } .ds-item:hover { background: var(--rail-hover, #1f2226); color: #fff; } .ds-item[aria-current='page'] { background: var(--pick, #e5002b); color: var(--on-pick, #fff); font-weight: 600; } .ds-item:focus-visible { outline: 2px solid var(--pick-bright, #ff3b52); outline-offset: 2px; }"
+    },
+    {
+      "name": "Rank Figure",
+      "kind": "custom",
+      "refersTo": "rank-pick",
+      "description": "Condensed tabular rank on an n2 tile; rank 01, the pick, sits on red.",
+      "html": "<div class=\"ds-ranks\"><span class=\"ds-rank ds-pick\">01</span><span class=\"ds-rank\">02</span><span class=\"ds-rank\">03</span></div>",
+      "css": ".ds-ranks { display: flex; gap: 8px; } .ds-rank { font-family: var(--f, 'Archivo', system-ui, sans-serif); min-width: 40px; height: 34px; padding: 0 6px; display: grid; place-items: center; border-radius: 8px; background: var(--chip, #ebecef); color: var(--text, #12151a); font-size: 22px; line-height: 1; font-weight: 800; font-stretch: 75%; font-variant-numeric: tabular-nums; } .ds-pick { background: var(--pick, #e5002b); color: var(--on-pick, #fff); }"
+    },
+    {
+      "name": "Slot Figure Row",
+      "kind": "custom",
+      "refersTo": "card-idea",
+      "description": "The signature listings row: a slot figure hangs before the title, overdue slots turn error red.",
+      "html": "<div class=\"ds-next\"><a href=\"#\"><span class=\"ds-slot\"><b>Today</b><small>Live 18.00</small></span><span class=\"ds-what\">What I changed after 100 videos</span></a><a href=\"#\"><span class=\"ds-slot ds-late\"><b>Fri 20</b><small>Overdue</small></span><span class=\"ds-what\">Five mistakes from my first year</span></a></div>",
+      "css": ".ds-next { font-family: var(--f, 'Archivo', system-ui, sans-serif); display: grid; border-top: 1px solid var(--border, #dee0e3); } .ds-next a { display: grid; grid-template-columns: 124px 1fr; gap: 16px; align-items: center; padding: 12px 8px 12px 4px; border-bottom: 1px solid var(--border, #dee0e3); color: var(--text, #12151a); text-decoration: none; transition: background-color 150ms cubic-bezier(.2, .8, .2, 1); } .ds-next a:hover { background: var(--hover, #f5f6f8); } .ds-slot { display: flex; flex-direction: column; gap: 4px; } .ds-slot b { font-size: 22px; line-height: 1; font-weight: 800; font-stretch: 75%; font-variant-numeric: tabular-nums; text-transform: uppercase; } .ds-slot small { font-size: 11px; line-height: 14px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6a6d73); } .ds-late b, .ds-late small { color: var(--red-ink, #c22826); } .ds-what { font-size: 15px; font-weight: 650; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Channel's Listings Page",
+    "overview": "YouTube OS reads like the printed TV guide for one channel. Every video hangs a slot in the margin (TODAY, THU 26, DEC 1) the way a programme hangs its time, today's ideas are ranked 01 to 10 in heavy condensed figures, and the day's pick is marked in on-air red. The rest of the page is white paper and blue-black ink, ruled into rows where lists live.\n\nThe world supplies type, palette, density and one signature move, the slot figure. It never supplies layout or controls: the shell is a standard ink rail on the left, a 60px work-area header, and web-standard buttons, tabs, inputs, menus, tables and a month calendar. Script, chat and research pages stay quiet, so the world shows up there only as type, ink, the rail and the red pick.\n\nThe dark theme is the same guide read late by the glow of the set. The ground drops to ink, type turns to newsprint white, the stage channels lift a step, and the red lifts to its bright step wherever it sits on ink as type or a mark. State changes step and never drift: 150 to 200ms on one ease-out curve, no overshoot, no entrance choreography.",
+    "keyCharacteristics": [
+      "One grotesk (Archivo) in two widths: condensed heavy for titles and figures, normal width for everything you read and operate.",
+      "Slot figures and rank figures carry real information: the date or the AI score order.",
+      "Red is rationed to four meanings; everything chosen, pressed or toggled is ink.",
+      "Eight stage channels colour the board, the calendar and every slot line.",
+      "Light is the default; dark is a full theme from the same neutral ramp."
+    ],
+    "rules": [
+      {
+        "name": "The Four Reds Rule",
+        "body": "Red means the brand mark, the current page, today and the pick, or the primary Create action. Anything else that is selected uses ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ramp Rule",
+        "body": "Every grey on screen comes from n0 to n10. No other neutral is introduced.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lifted Red Rule",
+        "body": "On ink, red type and marks use the lifted step (#ff3b52); solid red blocks keep #e5002b with white on them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figure Column Rule",
+        "body": "Dates, ranks and counts that line up use the condensed figure style with tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Rule",
+        "body": "Cards and panels declare elevation with a hairline border only. A shadow means the surface floats.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep red to the mark, the current page, today and the pick, and the Create button (The Four Reds Rule).",
+      "**Do** use the lifted red (#ff3b52) for red type or marks on ink.",
+      "**Do** set dates, ranks and counts in condensed tabular figures.",
+      "**Do** draw every grey from the n0 to n10 ramp.",
+      "**Do** keep state changes at 150 to 200ms on the one ease-out curve."
+    ],
+    "donts": [
+      "**Don't** use red for selected chips, toggles or filters; they are ink.",
+      "**Don't** put #e5002b as small text on ink; it falls to 3.8:1.",
+      "**Don't** add shadows to cards or panels at rest.",
+      "**Don't** introduce a second typeface for headings.",
+      "**Don't** use a play-button logo or Roboto; those belong to YouTube Studio."
+    ]
+  }
+}

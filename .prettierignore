@@ -1,0 +1,14 @@
+node_modules
+dist
+.output
+.vinxi
+pnpm-lock.yaml
+package-lock.json
+bun.lock
+routeTree.gen.ts
+
+# YouTube OS: the app's own browser, server and test code keeps its formatting
+channel
+public
+src/app
+tests

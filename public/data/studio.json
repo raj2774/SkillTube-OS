@@ -1,0 +1,203 @@
+{
+  "updated": "Example list",
+  "tiers": {
+    "mine": {
+      "label": "Example setup",
+      "short": "Example",
+      "badge": "Sample",
+      "sub": "Sample items with made up prices"
+    },
+    "mid": {
+      "label": "Mid-range example",
+      "short": "Mid",
+      "badge": "Sample",
+      "sub": "A cheaper example of the same slots"
+    },
+    "budget": {
+      "label": "Budget example",
+      "short": "Budget",
+      "badge": "Sample",
+      "sub": "A starter example"
+    }
+  },
+  "cats": ["Camera", "Audio", "Lighting"],
+  "slots": ["camera", "mic", "light"],
+  "slotLabel": {
+    "camera": "Camera",
+    "mic": "Microphone",
+    "light": "Light"
+  },
+  "items": [
+    {
+      "id": "ex-cam",
+      "tier": "mine",
+      "slot": "camera",
+      "cat": "Camera",
+      "brand": "Example",
+      "name": "Example camera",
+      "price": 800,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A sample camera card. Replace the name, price and link with gear you actually use.",
+      "a": ["Shows how a camera row looks in the studio list."],
+      "b": ["This is not a recommendation and not someone's real desk."],
+      "stats": [["Sample", "Camera"], ["Example", "Price"]],
+      "url": "https://example.com/camera",
+      "store": "Example"
+    },
+    {
+      "id": "ex-mic",
+      "tier": "mine",
+      "slot": "mic",
+      "cat": "Audio",
+      "brand": "Example",
+      "name": "Example microphone",
+      "price": 200,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A sample microphone card.",
+      "a": ["Sound matters more than the camera for a talking video."],
+      "b": ["Swap this for the mic you own."],
+      "stats": [["Sample", "Mic"], ["Example", "Price"]],
+      "url": "https://example.com/microphone",
+      "store": "Example"
+    },
+    {
+      "id": "ex-light",
+      "tier": "mine",
+      "slot": "light",
+      "cat": "Lighting",
+      "brand": "Example",
+      "name": "Example light",
+      "price": 120,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A sample light card.",
+      "a": ["One soft light in front of you is enough to start."],
+      "b": ["Replace the price with what you would actually pay."],
+      "stats": [["Sample", "Light"], ["Example", "Price"]],
+      "url": "https://example.com/light",
+      "store": "Example"
+    },
+    {
+      "id": "mid-cam",
+      "tier": "mid",
+      "slot": "camera",
+      "cat": "Camera",
+      "brand": "Example",
+      "name": "Example mid camera",
+      "price": 400,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A cheaper sample camera.",
+      "a": ["Same slot as the example camera, lower sample price."],
+      "b": ["Still an example, not a product review."],
+      "stats": [["Sample", "Camera"], ["Example", "Price"]],
+      "url": "https://example.com/camera-mid",
+      "store": "Example"
+    },
+    {
+      "id": "mid-mic",
+      "tier": "mid",
+      "slot": "mic",
+      "cat": "Audio",
+      "brand": "Example",
+      "name": "Example mid microphone",
+      "price": 90,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A cheaper sample microphone.",
+      "a": ["Keeps the audio slot in the mid-range example."],
+      "b": ["Put your own pick here."],
+      "stats": [["Sample", "Mic"], ["Example", "Price"]],
+      "url": "https://example.com/microphone-mid",
+      "store": "Example"
+    },
+    {
+      "id": "mid-light",
+      "tier": "mid",
+      "slot": "light",
+      "cat": "Lighting",
+      "brand": "Example",
+      "name": "Example mid light",
+      "price": 60,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A cheaper sample light.",
+      "a": ["Same job as the example light."],
+      "b": ["Sample price only."],
+      "stats": [["Sample", "Light"], ["Example", "Price"]],
+      "url": "https://example.com/light-mid",
+      "store": "Example"
+    },
+    {
+      "id": "bud-cam",
+      "tier": "budget",
+      "slot": "camera",
+      "cat": "Camera",
+      "brand": "Example",
+      "name": "Phone you already have",
+      "unit": "already yours",
+      "price": 0,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A sample reminder that a phone is enough to start.",
+      "a": ["No extra camera purchase in this example."],
+      "b": ["A phone mount helps. This card does not name a real product."],
+      "stats": [["$0", "Sample"], ["Phone", "Camera"]],
+      "url": "https://example.com/phone",
+      "store": "Example"
+    },
+    {
+      "id": "bud-mic",
+      "tier": "budget",
+      "slot": "mic",
+      "cat": "Audio",
+      "brand": "Example",
+      "name": "Example budget microphone",
+      "price": 40,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A low sample price for the microphone slot.",
+      "a": ["Shows the budget column."],
+      "b": ["Replace it before you tell anyone to buy it."],
+      "stats": [["Sample", "Mic"], ["Example", "Price"]],
+      "url": "https://example.com/microphone-budget",
+      "store": "Example"
+    },
+    {
+      "id": "bud-light",
+      "tier": "budget",
+      "slot": "light",
+      "cat": "Lighting",
+      "brand": "Example",
+      "name": "Window light",
+      "unit": "already yours",
+      "price": 0,
+      "skip": true,
+      "img": "gear/example.svg",
+      "fit": "contain",
+      "tag": "A sample of a free option: face a window.",
+      "a": ["Costs nothing in this example."],
+      "b": ["You cannot dim the sun. A lamp is easier at night."],
+      "stats": [["$0", "Sample"], ["Window", "Light"]],
+      "url": "",
+      "store": ""
+    }
+  ],
+  "spendFirst": [
+    ["Sound first.", "In this example, a microphone close to your mouth does more than a new camera."],
+    ["Light second.", "One soft light, or a window in front of you, is the sample starting point."],
+    ["Camera last.", "The sample budget build uses a phone until the sound and light are sorted."]
+  ],
+  "connects": [
+    ["Video, example", "Example camera to the computer. Replace this line with how your gear actually connects."],
+    ["Video, budget example", "Phone to the computer as a webcam."],
+    ["Audio", "Example microphone to the computer."]
+  ],
+  "notes": [
+    "Every name, price and link on this page is an example. Nothing here is a real shopping list.",
+    "Edit public/data/studio.json to put in your own gear. Keep the same fields: tier, slot, name, price, tag, url.",
+    "Prices are round sample numbers, not store prices."
+  ]
+}

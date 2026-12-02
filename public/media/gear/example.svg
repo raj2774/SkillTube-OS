@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Example gear">
+  <rect width="160" height="120" rx="12" fill="#e7eef8"/>
+  <rect x="48" y="36" width="64" height="48" rx="8" fill="#2f6fed"/>
+  <circle cx="80" cy="60" r="12" fill="#ffffff"/>
+</svg>

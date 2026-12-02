@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "example-writers",
+    "name": "Example Writers Room",
+    "owner": "Example Owner",
+    "cat": "Writing",
+    "crank": 1,
+    "orank": 1,
+    "tag": "A sample community for people who want a weekly writing habit. Prices and member counts here are made up.",
+    "price": 49,
+    "cur": "USD",
+    "bill": "Monthly",
+    "mrr": 4900,
+    "d30": 300,
+    "traffic": 1200,
+    "members": 100,
+    "sig": ["Price-rise urgency", "Guarantee"],
+    "offer": [
+      "A sample roadmap with one writing prompt a day",
+      "Two example live calls a month",
+      "A placeholder template pack"
+    ],
+    "url": "https://example.com/groups/example-writers",
+    "plat": 1,
+    "platnote": "Example platinum flag so the filter has one row.",
+    "cover": ""
+  },
+  {
+    "slug": "example-camera",
+    "name": "Example Camera Club",
+    "owner": "Sample Host",
+    "cat": "Video",
+    "crank": 1,
+    "orank": 2,
+    "tag": "A sample group about filming at a desk. Not a real community.",
+    "price": 79,
+    "cur": "USD",
+    "bill": "Monthly",
+    "mrr": 3160,
+    "d30": 120,
+    "traffic": 800,
+    "members": 40,
+    "sig": ["Live calls"],
+    "offer": [
+      "Example shot lists",
+      "One sample office-hours call a month"
+    ],
+    "url": "https://example.com/groups/example-camera",
+    "plat": null,
+    "platnote": null,
+    "cover": ""
+  },
+  {
+    "slug": "example-offers",
+    "name": "Example Offer Lab",
+    "owner": "Placeholder Coach",
+    "cat": "Offers",
+    "crank": 1,
+    "orank": 3,
+    "tag": "A sample group for practicing how to describe a product. All numbers are round examples.",
+    "price": 588,
+    "cur": "USD",
+    "bill": "Yearly",
+    "mrr": 2450,
+    "d30": 0,
+    "traffic": 400,
+    "members": 50,
+    "sig": ["Guarantee"],
+    "offer": [
+      "A sample offer worksheet",
+      "Example pricing notes"
+    ],
+    "url": "https://example.com/groups/example-offers",
+    "plat": null,
+    "platnote": null,
+    "cover": ""
+  },
+  {
+    "slug": "example-free",
+    "name": "Example Free Circle",
+    "owner": "Example Owner",
+    "cat": "Writing",
+    "crank": 2,
+    "orank": 4,
+    "tag": "A free sample tier so the pricing filter has a free row.",
+    "price": 0,
+    "cur": "USD",
+    "bill": "Free tier",
+    "mrr": 0,
+    "d30": 10,
+    "traffic": 200,
+    "members": 25,
+    "sig": ["Free tier"],
+    "offer": [
+      "A public sample prompt each week"
+    ],
+    "url": "https://example.com/groups/example-free",
+    "plat": null,
+    "platnote": null,
+    "cover": ""
+  }
+]
