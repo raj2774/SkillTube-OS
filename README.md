@@ -1,4 +1,4 @@
-# YouTube OS
+# SkillTube OS
 
 SkillTube OS is a small studio for running a YouTube channel. You fill in a short profile of your channel. The app then helps you write video ideas, titles, outlines, scripts and thumbnail concepts, and you move each video across a board from idea to published.
 
